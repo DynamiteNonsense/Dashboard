@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Дашборд продуктивности</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div>
+        <h1 class="app-title">Мой интерактивный дашборд</h1>
+        <p class="app-subtitle">Список дел, вдохновение и погода в одном месте</p>
+      </div>
+      <div class="app-controls">
+        <button id="add-todo-btn" class="btn btn--primary">+ ToDo</button>
+        <button id="add-quote-btn" class="btn btn--secondary">+ Цитата</button>
+        <button id="add-weather-btn" class="btn btn--ghost">+ Погода</button>
+      </div>
+    </header>
+
+    <main id="dashboard-root" class="dashboard-grid">
+    </main>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
